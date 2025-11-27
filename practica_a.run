@@ -1,0 +1,17 @@
+reset;
+
+# Cargar el modelo y los datos
+model practica_a.mod;
+data practica_a.dat;
+
+option solver gurobi;
+
+# Resolver el modelo
+solve;
+
+# Mostrar los valores óptimos de las variables de decisión
+display x;
+
+# Mostrar el valor de la función objetivo
+display flujo_total;
+
